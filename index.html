@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Akshay Portfolio</title>
+
+  <style>
+    body {
+      background-color: #111;
+      color: white;
+      font-family: Arial;
+      text-align: center;
+      padding: 40px;
+    }
+
+    .card {
+      background-color: #222;
+      padding: 20px;
+      border-radius: 12px;
+      width: 320px;
+      margin: auto;
+    }
+
+    h1 {
+      color: cyan;
+    }
+
+    button {
+      background-color: cyan;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 8px;
+      cursor: pointer;
+      margin-top: 15px;
+    }
+
+    button:hover {
+      background-color: white;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="card">
+    <h1>Akshay Kumar</h1>
+
+    <p>I am learning Web Development.</p>
+
+    <h3>Skills</h3>
+
+    <p>HTML | CSS | JavaScript</p>
+
+    <button onclick="openPage()">
+      Click Me
+    </button>
+  </div>
+
+  <script>
+    function openPage() {
+
+      alert("Welcome Akshay 🚀");
+
+      document.body.innerHTML = `
+      
+      <div style="padding:40px; font-family:Arial; text-align:center; color:white; background:#111; height:100vh;">
+      
+      <h1 style="color:cyan;">How HTML Works</h1>
+
+      <p>
+      HTML is used to create the structure of a website.
+      </p>
+
+      <p>
+      HTML creates headings, paragraphs, buttons, images and more.
+      </p>
+
+      <p>
+      CSS gives design and JavaScript adds actions.
+      </p>
+
+      <h2 style="color:lime;">
+      You created your first mini webpage 🎉
+      </h2>
+
+      </div>
+      `;
+    }
+  </script>
+
+</body>
+</html>
